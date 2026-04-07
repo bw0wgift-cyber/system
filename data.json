@@ -1,0 +1,36 @@
+{
+  "members": [
+    {
+      "id": "r2ps8tl1",
+      "name": "mustafa",
+      "role": "member"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "dxsqxhqt",
+      "title": "Set up dashboard project",
+      "description": "",
+      "status": "todo",
+      "priority": "high",
+      "due": "2026-04-24",
+      "followUp": "2026-04-26",
+      "assignees": []
+    }
+  ],
+  "pendingTasks": [],
+  "users": [
+    {
+      "id": "be8ryc2a",
+      "username": "testuser",
+      "password_hash": "MTIz",
+      "role": "admin"
+    },
+    {
+      "id": "4fw9ihtu",
+      "username": "Mustafa_Jaff",
+      "password_hash": "MTIzNDU2",
+      "role": "admin"
+    }
+  ]
+}
